@@ -1,16 +1,21 @@
-👋 Hi, I'm James Mendoza
-
 <div align="center">
 
 <img src="ban.png" width="100%" alt="James Mendoza Banner">
 
-<br>
+# 👋 Hi, I'm James Emmanuel Mendoza
+
+**Software Developer · Technical Support Engineer · Manila, PH**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF7133&center=true&vCenter=true&width=850&height=55&lines=Front-End+Developer;React+%7C+Next.js+%7C+TypeScript;MERN+Stack+Developer;PHP+%7C+Laravel+Developer;Building+clean%2C+scalable+web+applications" alt="Typing Animation">
 
 <br>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
 
 <br><br>
 
@@ -20,41 +25,35 @@
 
 <br><br>
 
-<a href="#-about-me"><img src="https://img.shields.io/badge/ABOUT-171717?style=for-the-badge&logo=readme&logoColor=FF7133" alt="About"></a>
-<a href="#-tech-stack"><img src="https://img.shields.io/badge/TECH_STACK-171717?style=for-the-badge&logo=codeforces&logoColor=FF7133" alt="Tech Stack"></a>
-<a href="#-github-analytics"><img src="https://img.shields.io/badge/ANALYTICS-171717?style=for-the-badge&logo=github&logoColor=FF7133" alt="Analytics"></a>
-<a href="#-contribution-activity"><img src="https://img.shields.io/badge/ACTIVITY-171717?style=for-the-badge&logo=githubactions&logoColor=FF7133" alt="Activity"></a>
-<a href="#-lets-connect"><img src="https://img.shields.io/badge/CONNECT-171717?style=for-the-badge&logo=gmail&logoColor=FF7133" alt="Connect"></a>
+<a href="#about"><img src="https://img.shields.io/badge/ABOUT-171717?style=for-the-badge&logo=readme&logoColor=FF7133" alt="About"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-171717?style=for-the-badge&logo=rocket&logoColor=FF7133" alt="Projects"></a>
+<a href="#stack"><img src="https://img.shields.io/badge/TECH_STACK-171717?style=for-the-badge&logo=codeforces&logoColor=FF7133" alt="Tech Stack"></a>
+<a href="#analytics"><img src="https://img.shields.io/badge/ANALYTICS-171717?style=for-the-badge&logo=github&logoColor=FF7133" alt="Analytics"></a>
+<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-171717?style=for-the-badge&logo=gmail&logoColor=FF7133" alt="Connect"></a>
 
 </div>
 
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
-👨‍💻 About Me
+<a id="about"></a>
+
+## 👨‍💻 About Me
 
 <table width="100%">
 <tr>
 <td width="58%" valign="middle">
 
-Hi, I'm James — Digital Craftsman.
+I'm a **Digital Craftsman** who loves building modern, responsive, and user-focused web applications.
 
-I'm a developer passionate about building modern, responsive, and user-focused web applications.
+I primarily work with **React, Next.js, and TypeScript**, and I explore full-stack development through the **MERN stack** and **PHP/Laravel**. I enjoy turning ideas into working products, writing maintainable code, and getting better with every project.
 
-I primarily work with React, Next.js, and TypeScript, while also exploring full-stack development through the MERN stack and PHP/Laravel.
+**What I focus on**
 
-I enjoy turning ideas into functional applications, writing maintainable code, solving problems, and continuously improving my development skills.
-
-What I focus on:
-
-Building responsive and accessible user interfaces.
-
-Developing scalable full-stack applications.
-
-Creating reliable APIs and backend services.
-
-Designing maintainable database structures.
-
-Learning modern development tools and best practices.
+- 🎯 Responsive and accessible user interfaces
+- 🏗️ Scalable full-stack applications
+- 🔌 Reliable APIs and backend services
+- 🗄️ Maintainable database structures
+- 📚 Modern tools and best practices
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -67,41 +66,96 @@ Learning modern development tools and best practices.
 
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
-🛠️ Tech Stack
+<a id="projects"></a>
 
-<table width="100%"> <tr> <td width="33%" align="center" valign="top">
+## 🚀 Featured Project
 
-🎨 Frontend
+<div align="center">
+
+### 🖥️ Portfolio OS
+
+**An interactive web desktop operating system that doubles as my portfolio.**
+
+<a href="https://emman-os-portfolio.com/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-FF7133?style=for-the-badge&logoColor=white" alt="Live Demo"></a>
+<a href="https://github.com/Ememman/OS"><img src="https://img.shields.io/badge/SOURCE_CODE-171717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"></a>
+
+</div>
+
+<br>
+
+Explore my work the way you'd use a real computer: open windows, launch apps, and switch between desktop styles.
+
+| Feature | What it does |
+| :--- | :--- |
+| 🪟 **Dual desktop modes** | Switch between macOS and Windows 11 styles. |
+| 💬 **Real-time chat** | Live messaging powered by Socket.IO. |
+| 🧪 **CodePlay sandbox** | An in-browser space for trying out code. |
+| ⌨️ **Interactive terminal** | A shell-style interface for exploring the portfolio. |
+| 🎮 **Retro games** | Classic games built right into the desktop. |
+| 🎵 **Music player** | Background music while you browse. |
+| 📁 **Project showcase** | Apps and files that present my work and resume. |
+
+<br>
+
+<details>
+<summary><b>More projects shown inside Portfolio OS (Click to expand)</b></summary>
+
+<br>
+
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **SandreaLee Salon Ecosystem** | Salon platform project. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
+| **Straive IMS** | Information management system. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
+| **Flash-Cards** | Study flash cards app. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
+| **Quiz-App** | Interactive quiz app. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
+
+</details>
+
+<img src="div.svg" width="100%" height="6" alt="Section Divider">
+
+<a id="stack"></a>
+
+## 🛠️ Tech Stack
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top">
+
+**🎨 Frontend**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=4" alt="Frontend Technologies">
 
 </td>
 <td width="33%" align="center" valign="top">
 
-⚙️ Backend & Database
+**⚙️ Backend & Database**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=4" alt="Backend and Database Technologies">
 
 </td>
 <td width="33%" align="center" valign="top">
 
-🧰 Development Tools
+**🧰 Development Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=4" alt="Development Tools">
 
-</td> </tr> </table>
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img src="cat-laptop.svg" width="180" alt="Animated Developer Cat">
+<img src="cat-laptop.svg" width="160" alt="Animated Developer Cat">
 
-Build • Learn • Improve • Repeat
+*Build • Learn • Improve • Repeat*
 
 </div>
 
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
-📊 GitHub Analytics
+<a id="analytics"></a>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -120,27 +174,19 @@ Build • Learn • Improve • Repeat
 </tr>
 </table>
 
-</div>
-
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
-
-🔥 Contribution Streak
-
-<div align="center">
-
 <img src="https://streak-stats.demolab.com?user=Ememman&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Contribution Streak">
 
-<br><br>
+<br>
 
-<img src="cat-laptop.svg" width="140" alt="Cat Coding">
-
-Commit • Push • Repeat
+*Commit • Push • Repeat*
 
 </div>
 
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
-🐍 Contribution Activity
+<a id="activity"></a>
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
@@ -150,11 +196,15 @@ Commit • Push • Repeat
 
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
-🤝 Let's Connect
+<a id="connect"></a>
+
+## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/Ememman"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> </a>
+<a href="https://emman-os-portfolio.com/"><img src="https://img.shields.io/badge/Portfolio-FF7133?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/james-emmanuel-mendoza-46b377373/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/Ememman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 <br><br>
 
