@@ -2,7 +2,7 @@
 
 <img src="ban.png" width="100%" alt="James Mendoza Banner">
 
-# 👋 Hi, I'm James Emmanuel Mendoza
+# <img src="https://api.iconify.design/fluent-emoji/waving-hand.svg" width="40" height="40" align="absmiddle" alt=""> Hi, I'm James Emmanuel Mendoza
 
 **Software Developer · Technical Support Engineer · Manila, PH**
 
@@ -37,7 +37,7 @@
 
 <a id="about"></a>
 
-## 👨‍💻 About Me
+## <img src="https://api.iconify.design/fluent-emoji/laptop.svg" width="32" height="32" align="absmiddle" alt=""> About Me
 
 <table width="100%">
 <tr>
@@ -49,11 +49,11 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 **What I focus on**
 
-- 🎯 Responsive and accessible user interfaces
-- 🏗️ Scalable full-stack applications
-- 🔌 Reliable APIs and backend services
-- 🗄️ Maintainable database structures
-- 📚 Modern tools and best practices
+- <img src="https://api.iconify.design/fluent-emoji/direct-hit.svg" width="22" height="22" align="absmiddle" alt=""> Responsive and accessible user interfaces
+- <img src="https://api.iconify.design/fluent-emoji/building-construction.svg" width="22" height="22" align="absmiddle" alt=""> Scalable full-stack applications
+- <img src="https://api.iconify.design/fluent-emoji/electric-plug.svg" width="22" height="22" align="absmiddle" alt=""> Reliable APIs and backend services
+- <img src="https://api.iconify.design/fluent-emoji/file-cabinet.svg" width="22" height="22" align="absmiddle" alt=""> Maintainable database structures
+- <img src="https://api.iconify.design/fluent-emoji/books.svg" width="22" height="22" align="absmiddle" alt=""> Modern tools and best practices
 
 </td>
 <td width="42%" align="center" valign="middle">
@@ -68,7 +68,7 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <a id="projects"></a>
 
-## 🚀 Featured Project
+## <img src="https://api.iconify.design/fluent-emoji/rocket.svg" width="32" height="32" align="absmiddle" alt=""> Featured Project
 
 <div align="center">
 
@@ -78,7 +78,7 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <br><br>
 
-<img src="https://api.iconify.design/fluent-emoji/desktop-computer.svg" width="44" alt="">
+<img src="https://api.iconify.design/fluent-emoji/desktop-computer.svg" width="56" height="56" alt="">
 
 ### Portfolio OS
 
@@ -100,51 +100,51 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <br><br>
 
-**✨ What's inside**
+<img src="https://api.iconify.design/fluent-emoji/sparkles.svg" width="24" height="24" align="absmiddle" alt=""> **What's inside**
 
 </div>
 
 <table width="100%">
 <tr>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/monitor.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Dual Desktop Modes">
+<img src="https://api.iconify.design/fluent-emoji/window.svg" width="52" height="52" alt="Dual Desktop Modes">
 <br><b>Dual Desktop Modes</b><br>
 <sub>Switch between macOS and Windows 11 styles.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/messages-square.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Real-time Chat">
+<img src="https://api.iconify.design/fluent-emoji/speech-balloon.svg" width="52" height="52" alt="Real-time Chat">
 <br><b>Real-time Chat</b><br>
 <sub>Live, instant messaging powered by Socket.IO.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/code.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="CodePlay Sandbox">
+<img src="https://api.iconify.design/fluent-emoji/test-tube.svg" width="52" height="52" alt="CodePlay Sandbox">
 <br><b>CodePlay Sandbox</b><br>
 <sub>An in-browser space for trying out code live.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/terminal.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Interactive Terminal">
+<img src="https://api.iconify.design/fluent-emoji/keyboard.svg" width="52" height="52" alt="Interactive Terminal">
 <br><b>Interactive Terminal</b><br>
 <sub>A shell-style way to explore the portfolio.</sub>
 </td>
 </tr>
 <tr>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Retro Games">
+<img src="https://api.iconify.design/fluent-emoji/video-game.svg" width="52" height="52" alt="Retro Games">
 <br><b>Retro Games</b><br>
 <sub>Classic games built right into the desktop.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/music.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Music Player">
+<img src="https://api.iconify.design/fluent-emoji/musical-note.svg" width="52" height="52" alt="Music Player">
 <br><b>Music Player</b><br>
 <sub>Background music while you browse around.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/folder-open.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Project Showcase">
+<img src="https://api.iconify.design/fluent-emoji/open-file-folder.svg" width="52" height="52" alt="Project Showcase">
 <br><b>Project Showcase</b><br>
 <sub>Apps and files that present my projects.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/file-text.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Resume">
+<img src="https://api.iconify.design/fluent-emoji/page-facing-up.svg" width="52" height="52" alt="Resume">
 <br><b>Resume</b><br>
 <sub>My experience and skills, right on the desktop.</sub>
 </td>
@@ -199,21 +199,21 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 <a id="stack"></a>
 
-## 🛠️ Tech Stack
+## <img src="https://api.iconify.design/fluent-emoji/hammer-and-wrench.svg" width="32" height="32" align="absmiddle" alt=""> Tech Stack
 
 <div align="center">
 
 <table>
 <tr>
-<td valign="middle"><b>🎨&nbsp;Frontend</b></td>
+<td valign="middle"><img src="https://api.iconify.design/fluent-emoji/artist-palette.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;<b>Frontend</b></td>
 <td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=5" width="346" alt="Frontend Technologies"><img src="https://api.iconify.design/devicon/react.svg?width=58&height=58" width="58" height="58" hspace="8" alt="React Native" title="React Native"><img src="https://skillicons.dev/icons?i=nextjs,tailwind&perline=2" width="130" alt="Next.js and Tailwind CSS"></td>
 </tr>
 <tr>
-<td valign="middle"><b>⚙️&nbsp;Backend&nbsp;&amp;&nbsp;DB</b></td>
+<td valign="middle"><img src="https://api.iconify.design/fluent-emoji/gear.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;<b>Backend&nbsp;&amp;&nbsp;DB</b></td>
 <td valign="middle"><img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=6" width="418" alt="Backend and Database Technologies"></td>
 </tr>
 <tr>
-<td valign="middle"><b>🧰&nbsp;Dev&nbsp;Tools</b></td>
+<td valign="middle"><img src="https://api.iconify.design/fluent-emoji/toolbox.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;<b>Dev&nbsp;Tools</b></td>
 <td valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=6" width="418" alt="Development Tools"></td>
 </tr>
 </table>
@@ -232,7 +232,7 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 <a id="analytics"></a>
 
-## 📊 GitHub Analytics
+## <img src="https://api.iconify.design/fluent-emoji/bar-chart.svg" width="32" height="32" align="absmiddle" alt=""> GitHub Analytics
 
 <div align="center">
 
@@ -255,7 +255,7 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 <br>
 
-*Commit • Push • Repeat*
+<img src="https://api.iconify.design/fluent-emoji/fire.svg" width="22" height="22" align="absmiddle" alt=""> *Commit • Push • Repeat*
 
 </div>
 
@@ -263,7 +263,7 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 <a id="activity"></a>
 
-## 🐍 Contribution Activity
+## <img src="https://api.iconify.design/fluent-emoji/snake.svg" width="32" height="32" align="absmiddle" alt=""> Contribution Activity
 
 <div align="center">
 
@@ -275,7 +275,7 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 <a id="connect"></a>
 
-## 🤝 Let's Connect
+## <img src="https://api.iconify.design/fluent-emoji/handshake.svg" width="32" height="32" align="absmiddle" alt=""> Let's Connect
 
 <div align="center">
 
