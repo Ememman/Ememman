@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <div align="center">
 
 <img src="ban.png" width="100%" alt="James Mendoza Banner">
@@ -9,6 +11,12 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF7133&center=true&vCenter=true&width=850&height=55&lines=Front-End+Developer;React+%7C+Next.js+%7C+TypeScript;MERN+Stack+Developer;PHP+%7C+Laravel+Developer;Building+clean%2C+scalable+web+applications" alt="Typing Animation">
 
 <br>
+
+<img src="https://img.shields.io/badge/Based_in-Manila,_PH-171717?style=flat-square&logo=googlemaps&logoColor=FF7133" alt="Location">
+<img src="https://img.shields.io/badge/Role-Software_Developer-171717?style=flat-square&logo=visualstudiocode&logoColor=FF7133" alt="Role">
+<img src="https://img.shields.io/badge/Building-Portfolio_OS-171717?style=flat-square&logo=react&logoColor=FF7133" alt="Currently building">
+
+<br><br>
 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
 <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
@@ -29,6 +37,7 @@
 <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-171717?style=for-the-badge&logo=rocket&logoColor=FF7133" alt="Projects"></a>
 <a href="#stack"><img src="https://img.shields.io/badge/TECH_STACK-171717?style=for-the-badge&logo=codeforces&logoColor=FF7133" alt="Tech Stack"></a>
 <a href="#analytics"><img src="https://img.shields.io/badge/ANALYTICS-171717?style=for-the-badge&logo=github&logoColor=FF7133" alt="Analytics"></a>
+<a href="#activity"><img src="https://img.shields.io/badge/ACTIVITY-171717?style=for-the-badge&logo=githubactions&logoColor=FF7133" alt="Activity"></a>
 <a href="#connect"><img src="https://img.shields.io/badge/CONNECT-171717?style=for-the-badge&logo=gmail&logoColor=FF7133" alt="Connect"></a>
 
 </div>
@@ -43,9 +52,9 @@
 <tr>
 <td width="58%" valign="middle">
 
-I'm a **Digital Craftsman** who loves building modern, responsive, and user-focused web applications.
+I'm a **Digital Craftsman** — a software developer and technical support engineer who loves turning ideas into modern, responsive, and user-focused web applications.
 
-I primarily work with **React, Next.js, and TypeScript**, and I explore full-stack development through the **MERN stack** and **PHP/Laravel**. I enjoy turning ideas into working products, writing maintainable code, and getting better with every project.
+My daily toolkit is **React, Next.js, and TypeScript**. I go full-stack with the **MERN stack** and **PHP/Laravel**, and I keep sharpening my craft with clean, maintainable code and a little more learning on every project.
 
 **What I focus on**
 
@@ -63,6 +72,8 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 </td>
 </tr>
 </table>
+
+<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
 
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
@@ -88,6 +99,8 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 </tr>
 </tbody>
 </table>
+
+<sub>Click the window to open the live desktop →</sub>
 
 <br><br>
 
@@ -208,6 +221,8 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 </details>
 
+<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
 <a id="stack"></a>
@@ -241,6 +256,8 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 </div>
 
+<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
 <a id="analytics"></a>
@@ -272,6 +289,8 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 </div>
 
+<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
 <a id="activity"></a>
@@ -284,6 +303,8 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 </div>
 
+<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+
 <img src="div.svg" width="100%" height="6" alt="Section Divider">
 
 <a id="connect"></a>
@@ -291,6 +312,10 @@ Interactive quiz app. *Add a one-line description.*<br>
 ## <img src="https://api.iconify.design/fluent-emoji/handshake.svg" width="32" height="32" align="absmiddle" alt=""> Let's Connect
 
 <div align="center">
+
+**Have an idea or a project in mind? Let's build something great together.**
+
+<br>
 
 <a href="https://emman-os-portfolio.com/"><img src="https://img.shields.io/badge/Portfolio-FF7133?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/james-emmanuel-mendoza-46b377373/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
