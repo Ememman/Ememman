@@ -68,7 +68,7 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <a id="projects"></a>
 
-## <img src="https://api.iconify.design/fluent-emoji/rocket.svg" width="32" height="32" align="absmiddle" alt=""> Featured Project
+## 🚀 Featured Project
 
 <div align="center">
 
@@ -100,51 +100,51 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <br><br>
 
-<img src="https://api.iconify.design/fluent-emoji/sparkles.svg" width="24" height="24" align="absmiddle" alt=""> **What's inside**
+**✨ What's inside**
 
 </div>
 
 <table width="100%">
 <tr>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/window.svg" width="52" height="52" alt="Dual Desktop Modes">
+<img src="https://api.iconify.design/lucide/monitor.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Dual Desktop Modes">
 <br><b>Dual Desktop Modes</b><br>
 <sub>Switch between macOS and Windows 11 styles.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/speech-balloon.svg" width="52" height="52" alt="Real-time Chat">
+<img src="https://api.iconify.design/lucide/messages-square.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Real-time Chat">
 <br><b>Real-time Chat</b><br>
 <sub>Live, instant messaging powered by Socket.IO.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/test-tube.svg" width="52" height="52" alt="CodePlay Sandbox">
+<img src="https://api.iconify.design/lucide/code.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="CodePlay Sandbox">
 <br><b>CodePlay Sandbox</b><br>
 <sub>An in-browser space for trying out code live.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/keyboard.svg" width="52" height="52" alt="Interactive Terminal">
+<img src="https://api.iconify.design/lucide/terminal.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Interactive Terminal">
 <br><b>Interactive Terminal</b><br>
 <sub>A shell-style way to explore the portfolio.</sub>
 </td>
 </tr>
 <tr>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/video-game.svg" width="52" height="52" alt="Retro Games">
+<img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Retro Games">
 <br><b>Retro Games</b><br>
 <sub>Classic games built right into the desktop.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/musical-note.svg" width="52" height="52" alt="Music Player">
+<img src="https://api.iconify.design/lucide/music.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Music Player">
 <br><b>Music Player</b><br>
 <sub>Background music while you browse around.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/open-file-folder.svg" width="52" height="52" alt="Project Showcase">
+<img src="https://api.iconify.design/lucide/folder-open.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Project Showcase">
 <br><b>Project Showcase</b><br>
 <sub>Apps and files that present my projects.</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/fluent-emoji/page-facing-up.svg" width="52" height="52" alt="Resume">
+<img src="https://api.iconify.design/lucide/file-text.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Resume">
 <br><b>Resume</b><br>
 <sub>My experience and skills, right on the desktop.</sub>
 </td>
