@@ -72,49 +72,81 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <div align="center">
 
-### 🖥️ Portfolio OS
+<a href="https://emman-os-portfolio.com/">
+  <img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS — interactive web desktop">
+</a>
+
+<br><br>
+
+<img src="https://api.iconify.design/fluent-emoji/desktop-computer.svg" width="44" alt="">
+
+### Portfolio OS
 
 **An interactive web desktop operating system that doubles as my portfolio.**
+
+<sub>Open windows, launch apps, and switch between macOS and Windows 11 — all inside your browser.</sub>
+
+<br><br>
 
 <a href="https://emman-os-portfolio.com/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-FF7133?style=for-the-badge&logoColor=white" alt="Live Demo"></a>
 <a href="https://github.com/Ememman/OS"><img src="https://img.shields.io/badge/SOURCE_CODE-171717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"></a>
 
-</div>
-
-<div align="center">
+<br><br>
 
 <img src="https://img.shields.io/badge/macOS-Mode-171717?style=flat-square&logo=apple&logoColor=white" alt="macOS mode">
 <img src="https://img.shields.io/badge/Windows_11-Mode-171717?style=flat-square&logo=windows11&logoColor=0078D4" alt="Windows 11 mode">
 <img src="https://img.shields.io/badge/Socket.IO-Real--time_Chat-171717?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
 <img src="https://img.shields.io/badge/Built_by-Emman-171717?style=flat-square&logo=github&logoColor=FF7133" alt="Built by Emman">
 
-</div>
+<br><br>
 
-<br>
+**✨ What's inside**
+
+</div>
 
 <table width="100%">
 <tr>
-<td width="52%" valign="middle">
-
-Explore my work the way you'd use a real computer: open windows, launch apps, and switch between desktop styles.
-
-- 🪟 **Dual desktop modes** — switch between macOS and Windows 11 styles
-- 💬 **Real-time chat** — live messaging powered by Socket.IO
-- 🧪 **CodePlay sandbox** — an in-browser space for trying out code
-- ⌨️ **Interactive terminal** — a shell-style way to explore the portfolio
-- 🎮 **Retro games** — classic games built right into the desktop
-- 🎵 **Music player** — background music while you browse
-- 📁 **Project showcase** — apps and files presenting my work and resume
-
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/monitor.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Dual Desktop Modes">
+<br><b>Dual Desktop Modes</b><br>
+<sub>Switch between macOS and Windows 11 styles.</sub>
 </td>
-<td width="48%" align="center" valign="middle">
-
-<a href="https://emman-os-portfolio.com/">
-  <img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS preview">
-</a>
-
-<sub>👆 Click to launch the live desktop</sub>
-
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/messages-square.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Real-time Chat">
+<br><b>Real-time Chat</b><br>
+<sub>Live, instant messaging powered by Socket.IO.</sub>
+</td>
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/code.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="CodePlay Sandbox">
+<br><b>CodePlay Sandbox</b><br>
+<sub>An in-browser space for trying out code live.</sub>
+</td>
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/terminal.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Interactive Terminal">
+<br><b>Interactive Terminal</b><br>
+<sub>A shell-style way to explore the portfolio.</sub>
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Retro Games">
+<br><b>Retro Games</b><br>
+<sub>Classic games built right into the desktop.</sub>
+</td>
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/music.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Music Player">
+<br><b>Music Player</b><br>
+<sub>Background music while you browse around.</sub>
+</td>
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/folder-open.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Project Showcase">
+<br><b>Project Showcase</b><br>
+<sub>Apps and files that present my projects.</sub>
+</td>
+<td width="25%" valign="top" align="center">
+<img src="https://api.iconify.design/lucide/file-text.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Resume">
+<br><b>Resume</b><br>
+<sub>My experience and skills, right on the desktop.</sub>
 </td>
 </tr>
 </table>
@@ -127,9 +159,6 @@ Explore my work the way you'd use a real computer: open windows, launch apps, an
 <br>
 
 <table width="100%">
-<tr>
-<td colspan="2"><img src="div.svg" width="100%" height="1" alt=""></td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -172,31 +201,28 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 ## 🛠️ Tech Stack
 
-<table width="100%">
+<div align="center">
+
+<table>
 <tr>
-<td width="33%" align="center" valign="top">
-
-**🎨 Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=4" width="300" alt="Frontend Technologies">
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**⚙️ Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=4" width="300" alt="Backend and Database Technologies">
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**🧰 Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=4" width="300" alt="Development Tools">
-
-</td>
+<td valign="middle"><b>🎨&nbsp;Frontend</b></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" width="490" alt="Frontend Technologies"></td>
+</tr>
+<tr>
+<td valign="middle"><b>📱&nbsp;Mobile</b></td>
+<td valign="middle"><img src="react-native.svg" width="58" height="58" alt="React Native">&nbsp;&nbsp;<b>React Native</b></td>
+</tr>
+<tr>
+<td valign="middle"><b>⚙️&nbsp;Backend&nbsp;&amp;&nbsp;DB</b></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=6" width="418" alt="Backend and Database Technologies"></td>
+</tr>
+<tr>
+<td valign="middle"><b>🧰&nbsp;Dev&nbsp;Tools</b></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=6" width="418" alt="Development Tools"></td>
 </tr>
 </table>
+
+</div>
 
 <div align="center">
 
