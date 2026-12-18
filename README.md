@@ -206,11 +206,7 @@ Interactive quiz app. *Add a one-line description.*<br>
 <table>
 <tr>
 <td valign="middle"><b>🎨&nbsp;Frontend</b></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" width="490" alt="Frontend Technologies"></td>
-</tr>
-<tr>
-<td valign="middle"><b>📱&nbsp;Mobile</b></td>
-<td valign="middle"><img src="react-native.svg" width="58" height="58" alt="React Native">&nbsp;&nbsp;<b>React Native</b></td>
+<td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=5" width="346" alt="Frontend Technologies"><img src="https://api.iconify.design/devicon/react.svg?width=58&height=58" width="58" height="58" hspace="8" alt="React Native" title="React Native"><img src="https://skillicons.dev/icons?i=nextjs,tailwind&perline=2" width="130" alt="Next.js and Tailwind CSS"></td>
 </tr>
 <tr>
 <td valign="middle"><b>⚙️&nbsp;Backend&nbsp;&amp;&nbsp;DB</b></td>
