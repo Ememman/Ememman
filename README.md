@@ -72,9 +72,22 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 <div align="center">
 
-<a href="https://emman-os-portfolio.com/">
-  <img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS — interactive web desktop">
-</a>
+<table width="100%">
+<thead>
+<tr>
+<th width="20%" align="left"><img src="https://api.iconify.design/fluent-emoji/red-circle.svg" width="14" height="14" hspace="3" alt="close"><img src="https://api.iconify.design/fluent-emoji/yellow-circle.svg" width="14" height="14" hspace="3" alt="minimize"><img src="https://api.iconify.design/fluent-emoji/green-circle.svg" width="14" height="14" hspace="3" alt="maximize"></th>
+<th width="60%" align="center"><sub><img src="https://api.iconify.design/fluent-emoji/locked.svg" width="12" height="12" alt="">&nbsp;emman-os-portfolio.com</sub></th>
+<th width="20%" align="right"><sub>Portfolio&nbsp;OS</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="3" align="center">
+<a href="https://emman-os-portfolio.com/"><img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS — interactive web desktop"></a>
+</td>
+</tr>
+</tbody>
+</table>
 
 <br><br>
 
