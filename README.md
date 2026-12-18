@@ -178,21 +178,21 @@ Interactive quiz app. *Add a one-line description.*<br>
 
 **🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=4" width="100%" alt="Frontend Technologies">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=4" width="300" alt="Frontend Technologies">
 
 </td>
 <td width="33%" align="center" valign="top">
 
 **⚙️ Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=4" width="100%" alt="Backend and Database Technologies">
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=4" width="300" alt="Backend and Database Technologies">
 
 </td>
 <td width="33%" align="center" valign="top">
 
 **🧰 Development Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=4" width="100%" alt="Development Tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=4" width="300" alt="Development Tools">
 
 </td>
 </tr>
