@@ -81,19 +81,43 @@ I primarily work with **React, Next.js, and TypeScript**, and I explore full-sta
 
 </div>
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/macOS-Mode-171717?style=flat-square&logo=apple&logoColor=white" alt="macOS mode">
+<img src="https://img.shields.io/badge/Windows_11-Mode-171717?style=flat-square&logo=windows11&logoColor=0078D4" alt="Windows 11 mode">
+<img src="https://img.shields.io/badge/Socket.IO-Real--time_Chat-171717?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
+<img src="https://img.shields.io/badge/Built_by-Emman-171717?style=flat-square&logo=github&logoColor=FF7133" alt="Built by Emman">
+
+</div>
+
 <br>
+
+<table width="100%">
+<tr>
+<td width="52%" valign="middle">
 
 Explore my work the way you'd use a real computer: open windows, launch apps, and switch between desktop styles.
 
-| Feature | What it does |
-| :--- | :--- |
-| 🪟 **Dual desktop modes** | Switch between macOS and Windows 11 styles. |
-| 💬 **Real-time chat** | Live messaging powered by Socket.IO. |
-| 🧪 **CodePlay sandbox** | An in-browser space for trying out code. |
-| ⌨️ **Interactive terminal** | A shell-style interface for exploring the portfolio. |
-| 🎮 **Retro games** | Classic games built right into the desktop. |
-| 🎵 **Music player** | Background music while you browse. |
-| 📁 **Project showcase** | Apps and files that present my work and resume. |
+- 🪟 **Dual desktop modes** — switch between macOS and Windows 11 styles
+- 💬 **Real-time chat** — live messaging powered by Socket.IO
+- 🧪 **CodePlay sandbox** — an in-browser space for trying out code
+- ⌨️ **Interactive terminal** — a shell-style way to explore the portfolio
+- 🎮 **Retro games** — classic games built right into the desktop
+- 🎵 **Music player** — background music while you browse
+- 📁 **Project showcase** — apps and files presenting my work and resume
+
+</td>
+<td width="48%" align="center" valign="middle">
+
+<a href="https://emman-os-portfolio.com/">
+  <img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS preview">
+</a>
+
+<sub>👆 Click to launch the live desktop</sub>
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -102,12 +126,43 @@ Explore my work the way you'd use a real computer: open windows, launch apps, an
 
 <br>
 
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **SandreaLee Salon Ecosystem** | Salon platform project. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
-| **Straive IMS** | Information management system. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
-| **Flash-Cards** | Study flash cards app. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
-| **Quiz-App** | Interactive quiz app. *Add a one-line description.* | [Repo](https://github.com/Ememman) |
+<table width="100%">
+<tr>
+<td colspan="2"><img src="div.svg" width="100%" height="1" alt=""></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**SandreaLee Salon Ecosystem**<br>
+Salon platform project. *Add a one-line description.*<br>
+[Repo](https://github.com/Ememman)
+
+</td>
+<td width="50%" valign="top">
+
+**Straive IMS**<br>
+Information management system. *Add a one-line description.*<br>
+[Repo](https://github.com/Ememman)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Flash-Cards**<br>
+Study flash cards app. *Add a one-line description.*<br>
+[Repo](https://github.com/Ememman)
+
+</td>
+<td width="50%" valign="top">
+
+**Quiz-App**<br>
+Interactive quiz app. *Add a one-line description.*<br>
+[Repo](https://github.com/Ememman)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -123,21 +178,21 @@ Explore my work the way you'd use a real computer: open windows, launch apps, an
 
 **🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=4" alt="Frontend Technologies">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=4" width="100%" alt="Frontend Technologies">
 
 </td>
 <td width="33%" align="center" valign="top">
 
 **⚙️ Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=4" alt="Backend and Database Technologies">
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=4" width="100%" alt="Backend and Database Technologies">
 
 </td>
 <td width="33%" align="center" valign="top">
 
 **🧰 Development Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=4" alt="Development Tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=4" width="100%" alt="Development Tools">
 
 </td>
 </tr>
