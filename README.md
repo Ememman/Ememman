@@ -2,335 +2,474 @@
 
 <div align="center">
 
-<img src="ban.png" width="100%" alt="James Mendoza Banner">
+<!-- SYSTEM HEADER -->
 
-# <img src="https://api.iconify.design/fluent-emoji/waving-hand.svg" width="40" height="40" align="absmiddle" alt=""> Hi, I'm James Emmanuel Mendoza
-
-**Software Developer · Technical Support Engineer · Manila, PH**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF7133&center=true&vCenter=true&width=850&height=55&lines=Front-End+Developer;React+%7C+Next.js+%7C+TypeScript;MERN+Stack+Developer;PHP+%7C+Laravel+Developer;Building+clean%2C+scalable+web+applications" alt="Typing Animation">
+<img src="ban.png" width="100%" alt="James Emmanuel Mendoza — Developer Banner">
 
 <br>
 
-<img src="https://img.shields.io/badge/Based_in-Manila,_PH-171717?style=flat-square&logo=googlemaps&logoColor=FF7133" alt="Location">
-<img src="https://img.shields.io/badge/Role-Software_Developer-171717?style=flat-square&logo=visualstudiocode&logoColor=FF7133" alt="Role">
-<img src="https://img.shields.io/badge/Building-Portfolio_OS-171717?style=flat-square&logo=react&logoColor=FF7133" alt="Currently building">
+# `> SYSTEM.INITIALIZE()`
+
+<img src="https://api.iconify.design/fluent-emoji/waving-hand.svg" width="34" height="34" align="absmiddle" alt="">
+
+# JAMES EMMANUEL MENDOZA
+
+### `SOFTWARE DEVELOPER // TECHNICAL SUPPORT ENGINEER`
+
+`MANILA, PHILIPPINES`
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=850&height=55&lines=FRONT-END+DEVELOPER;REACT+%7C+NEXT.JS+%7C+TYPESCRIPT;MERN+STACK+DEVELOPER;PHP+%7C+LARAVEL+DEVELOPER;BUILDING+SCALABLE+DIGITAL+SYSTEMS" alt="Developer Status">
 
 <br><br>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+<!-- SYSTEM STATUS -->
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-05070A?style=for-the-badge&logo=statuspage&logoColor=00F5FF" alt="System Online">
+<img src="https://img.shields.io/badge/ROLE-SOFTWARE_ENGINEER-05070A?style=for-the-badge&logo=visualstudiocode&logoColor=00F5FF" alt="Software Engineer">
+<img src="https://img.shields.io/badge/LOCATION-MANILA_PH-05070A?style=for-the-badge&logo=googlemaps&logoColor=00F5FF" alt="Manila Philippines">
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Ememman&label=PROFILE+VIEWS&color=FF7133&style=flat-square" alt="Profile Views">
-<img src="https://img.shields.io/github/followers/Ememman?label=FOLLOWERS&style=flat-square&color=FF7133&logo=github" alt="Followers">
-<img src="https://img.shields.io/github/stars/Ememman?label=STARS&style=flat-square&color=FF7133&logo=github" alt="Stars">
+<!-- CORE TECHNOLOGIES -->
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,php,laravel&theme=dark" alt="Core Technologies">
 
 <br><br>
 
-<a href="#about"><img src="https://img.shields.io/badge/ABOUT-171717?style=for-the-badge&logo=readme&logoColor=FF7133" alt="About"></a>
-<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-171717?style=for-the-badge&logo=rocket&logoColor=FF7133" alt="Projects"></a>
-<a href="#stack"><img src="https://img.shields.io/badge/TECH_STACK-171717?style=for-the-badge&logo=codeforces&logoColor=FF7133" alt="Tech Stack"></a>
-<a href="#analytics"><img src="https://img.shields.io/badge/ANALYTICS-171717?style=for-the-badge&logo=github&logoColor=FF7133" alt="Analytics"></a>
-<a href="#activity"><img src="https://img.shields.io/badge/ACTIVITY-171717?style=for-the-badge&logo=githubactions&logoColor=FF7133" alt="Activity"></a>
-<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-171717?style=for-the-badge&logo=gmail&logoColor=FF7133" alt="Connect"></a>
+<img src="https://komarev.com/ghpvc/?username=Ememman&label=PROFILE+ACCESS&color=00F5FF&style=for-the-badge" alt="Profile Views">
+<img src="https://img.shields.io/github/followers/Ememman?label=NETWORK&style=for-the-badge&color=00F5FF&logo=github" alt="Followers">
+<img src="https://img.shields.io/github/stars/Ememman?label=REPOSITORY+STARS&style=for-the-badge&color=00F5FF&logo=github" alt="Stars">
+
+<br><br>
+
+<!-- NAVIGATION -->
+
+<a href="#about">
+<img src="https://img.shields.io/badge/01_ABOUT-05070A?style=for-the-badge&logo=readme&logoColor=00F5FF" alt="About">
+</a>
+
+<a href="#projects">
+<img src="https://img.shields.io/badge/02_PROJECTS-05070A?style=for-the-badge&logo=rocket&logoColor=00F5FF" alt="Projects">
+</a>
+
+<a href="#stack">
+<img src="https://img.shields.io/badge/03_TECH_STACK-05070A?style=for-the-badge&logo=codeforces&logoColor=00F5FF" alt="Tech Stack">
+</a>
+
+<a href="#analytics">
+<img src="https://img.shields.io/badge/04_ANALYTICS-05070A?style=for-the-badge&logo=github&logoColor=00F5FF" alt="Analytics">
+</a>
+
+<a href="#activity">
+<img src="https://img.shields.io/badge/05_ACTIVITY-05070A?style=for-the-badge&logo=githubactions&logoColor=00F5FF" alt="Activity">
+</a>
+
+<a href="#connect">
+<img src="https://img.shields.io/badge/06_CONNECT-05070A?style=for-the-badge&logo=gmail&logoColor=00F5FF" alt="Connect">
+</a>
 
 </div>
 
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
+<br>
+
+<img src="div.svg" width="100%" height="6" alt="System Divider">
+
+---
 
 <a id="about"></a>
 
-## <img src="https://api.iconify.design/fluent-emoji/laptop.svg" width="32" height="32" align="absmiddle" alt=""> About Me
-
-<table width="100%">
-<tr>
-<td width="58%" valign="middle">
-
-I'm a **Digital Craftsman** — a software developer and technical support engineer who loves turning ideas into modern, responsive, and user-focused web applications.
-
-My daily toolkit is **React, Next.js, and TypeScript**. I go full-stack with the **MERN stack** and **PHP/Laravel**, and I keep sharpening my craft with clean, maintainable code and a little more learning on every project.
-
-**What I focus on**
-
-- <img src="https://api.iconify.design/fluent-emoji/direct-hit.svg" width="22" height="22" align="absmiddle" alt=""> Responsive and accessible user interfaces
-- <img src="https://api.iconify.design/fluent-emoji/building-construction.svg" width="22" height="22" align="absmiddle" alt=""> Scalable full-stack applications
-- <img src="https://api.iconify.design/fluent-emoji/electric-plug.svg" width="22" height="22" align="absmiddle" alt=""> Reliable APIs and backend services
-- <img src="https://api.iconify.design/fluent-emoji/file-cabinet.svg" width="22" height="22" align="absmiddle" alt=""> Maintainable database structures
-- <img src="https://api.iconify.design/fluent-emoji/books.svg" width="22" height="22" align="absmiddle" alt=""> Modern tools and best practices
-
-</td>
-<td width="42%" align="center" valign="middle">
-
-<img src="about-card.svg" width="100%" alt="James.ts Animated Code Card">
-
-</td>
-</tr>
-</table>
-
-<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
-
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
-
-<a id="projects"></a>
-
-## 🚀 Featured Project
+## `01 // ABOUT.ME`
 
 <div align="center">
 
 <table width="100%">
-<thead>
 <tr>
-<th width="20%" align="left"><img src="https://api.iconify.design/fluent-emoji/red-circle.svg" width="14" height="14" hspace="3" alt="close"><img src="https://api.iconify.design/fluent-emoji/yellow-circle.svg" width="14" height="14" hspace="3" alt="minimize"><img src="https://api.iconify.design/fluent-emoji/green-circle.svg" width="14" height="14" hspace="3" alt="maximize"></th>
-<th width="60%" align="center"><sub><img src="https://api.iconify.design/fluent-emoji/locked.svg" width="12" height="12" alt="">&nbsp;emman-os-portfolio.com</sub></th>
-<th width="20%" align="right"><sub>Portfolio&nbsp;OS</sub></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td colspan="3" align="center">
-<a href="https://emman-os-portfolio.com/"><img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS — interactive web desktop"></a>
+
+<td width="58%" valign="middle">
+
+### `> USER_PROFILE`
+
+I'm a **software developer and technical support engineer** focused on building modern, responsive, and user-centered digital experiences.
+
+My primary stack revolves around **React, Next.js, and TypeScript**, while my full-stack work extends into the **MERN ecosystem and PHP/Laravel**.
+
+I enjoy transforming ideas into practical systems — from interactive interfaces and dashboards to complete full-stack applications.
+
+<br>
+
+### `> CORE_DIRECTIVES`
+
+- `01` — Build responsive and accessible interfaces
+- `02` — Design scalable full-stack applications
+- `03` — Develop reliable APIs and backend services
+- `04` — Maintain clean and structured databases
+- `05` — Continuously learn modern technologies
+- `06` — Solve problems through practical engineering
+
+<br>
+
+### `> CURRENT_MISSION`
+
+```text
+BUILD → TEST → LEARN → IMPROVE → REPEAT
+```
+
 </td>
+
+<td width="42%" align="center" valign="middle">
+
+<img src="about-card.svg" width="100%" alt="Developer System Card">
+
+</td>
+
 </tr>
-</tbody>
 </table>
-
-<sub>Click the window to open the live desktop →</sub>
-
-<br><br>
-
-<img src="https://api.iconify.design/fluent-emoji/desktop-computer.svg" width="56" height="56" alt="">
-
-### Portfolio OS
-
-**An interactive web desktop operating system that doubles as my portfolio.**
-
-<sub>Open windows, launch apps, and switch between macOS and Windows 11 — all inside your browser.</sub>
-
-<br><br>
-
-<a href="https://emman-os-portfolio.com/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-FF7133?style=for-the-badge&logoColor=white" alt="Live Demo"></a>
-<a href="https://github.com/Ememman/OS"><img src="https://img.shields.io/badge/SOURCE_CODE-171717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"></a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/macOS-Mode-171717?style=flat-square&logo=apple&logoColor=white" alt="macOS mode">
-<img src="https://img.shields.io/badge/Windows_11-Mode-171717?style=flat-square&logo=windows11&logoColor=0078D4" alt="Windows 11 mode">
-<img src="https://img.shields.io/badge/Socket.IO-Real--time_Chat-171717?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO">
-<img src="https://img.shields.io/badge/Built_by-Emman-171717?style=flat-square&logo=github&logoColor=FF7133" alt="Built by Emman">
-
-<br><br>
-
-**✨ What's inside**
 
 </div>
 
+<p align="right">
+<a href="#top"><sub>↑ RETURN TO SYSTEM CORE</sub></a>
+</p>
+
+<img src="div.svg" width="100%" height="6" alt="System Divider">
+
+---
+
+<a id="projects"></a>
+
+## `02 // PROJECT.DATABASE`
+
+<div align="center">
+
+### `★ PRIMARY SYSTEM`
+
+# PORTFOLIO OS
+
+**An interactive operating-system-inspired developer portfolio.**
+
+<br>
+
+<a href="https://emman-os-portfolio.com/">
+<img src="https://emman-os-portfolio.com/og-preview.png" width="100%" alt="Portfolio OS">
+</a>
+
+<br><br>
+
+<a href="https://emman-os-portfolio.com/">
+<img src="https://img.shields.io/badge/▶_LAUNCH_SYSTEM-00F5FF?style=for-the-badge&logoColor=05070A" alt="Launch Portfolio">
+</a>
+
+<a href="https://github.com/Ememman/OS">
+<img src="https://img.shields.io/badge/SOURCE_CODE-05070A?style=for-the-badge&logo=github&logoColor=00F5FF" alt="Source Code">
+</a>
+
+<br><br>
+
+`macOS MODE` · `WINDOWS 11 MODE` · `REAL-TIME CHAT` · `INTERACTIVE TERMINAL`
+
+</div>
+
+### `> SYSTEM_DESCRIPTION`
+
+Portfolio OS transforms a traditional developer portfolio into an interactive desktop environment.
+
+Users can open applications, explore projects, view experience, interact with a terminal, and switch between different desktop environments — directly inside the browser.
+
+### `> INSTALLED_MODULES`
+
 <table width="100%">
 <tr>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/monitor.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Dual Desktop Modes">
-<br><b>Dual Desktop Modes</b><br>
-<sub>Switch between macOS and Windows 11 styles.</sub>
+
+### `01`
+
+**DUAL DESKTOP**
+
+Switch between macOS and Windows 11-inspired environments.
+
 </td>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/messages-square.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Real-time Chat">
-<br><b>Real-time Chat</b><br>
-<sub>Live, instant messaging powered by Socket.IO.</sub>
+
+### `02`
+
+**REAL-TIME CHAT**
+
+Instant communication powered by Socket.IO.
+
 </td>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/code.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="CodePlay Sandbox">
-<br><b>CodePlay Sandbox</b><br>
-<sub>An in-browser space for trying out code live.</sub>
+
+### `03`
+
+**CODEPLAY**
+
+An interactive environment for experimenting with code.
+
 </td>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/terminal.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Interactive Terminal">
-<br><b>Interactive Terminal</b><br>
-<sub>A shell-style way to explore the portfolio.</sub>
+
+### `04`
+
+**TERMINAL**
+
+Explore the portfolio through a shell-inspired interface.
+
 </td>
+
 </tr>
+
 <tr>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Retro Games">
-<br><b>Retro Games</b><br>
-<sub>Classic games built right into the desktop.</sub>
+
+### `05`
+
+**RETRO GAMES**
+
+Classic games integrated directly into the desktop.
+
 </td>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/music.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Music Player">
-<br><b>Music Player</b><br>
-<sub>Background music while you browse around.</sub>
+
+### `06`
+
+**MEDIA PLAYER**
+
+Built-in music experience while exploring the system.
+
 </td>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/folder-open.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Project Showcase">
-<br><b>Project Showcase</b><br>
-<sub>Apps and files that present my projects.</sub>
+
+### `07`
+
+**PROJECT HUB**
+
+Interactive applications for showcasing development work.
+
 </td>
+
 <td width="25%" valign="top" align="center">
-<img src="https://api.iconify.design/lucide/file-text.svg?color=%23FF7133&width=36&height=36" width="36" height="36" alt="Resume">
-<br><b>Resume</b><br>
-<sub>My experience and skills, right on the desktop.</sub>
+
+### `08`
+
+**RESUME**
+
+Professional experience and skills inside the OS.
+
 </td>
+
 </tr>
 </table>
 
 <br>
 
 <details>
-<summary><b>More projects shown inside Portfolio OS (Click to expand)</b></summary>
+<summary><b>▸ OTHER SYSTEMS IN THE DATABASE</b></summary>
 
 <br>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**SandreaLee Salon Ecosystem**<br>
-Salon platform project. *Add a one-line description.*<br>
-[Repo](https://github.com/Ememman)
-
-</td>
-<td width="50%" valign="top">
-
-**Straive IMS**<br>
-Information management system. *Add a one-line description.*<br>
-[Repo](https://github.com/Ememman)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Flash-Cards**<br>
-Study flash cards app. *Add a one-line description.*<br>
-[Repo](https://github.com/Ememman)
-
-</td>
-<td width="50%" valign="top">
-
-**Quiz-App**<br>
-Interactive quiz app. *Add a one-line description.*<br>
-[Repo](https://github.com/Ememman)
-
-</td>
-</tr>
-</table>
+| PROJECT | TYPE | DESCRIPTION |
+|---|---|---|
+| **SandreaLee Salon Ecosystem** | Full-Stack Platform | Salon management, bookings, staff, training, inventory and administrative workflows. |
+| **Straive IMS** | Information System | Information management platform designed around structured data and workflow management. |
+| **Flash-Cards** | React Application | Interactive study application for reviewing and memorizing information. |
+| **Quiz-App** | Web Application | Interactive quiz platform designed around assessment and user interaction. |
 
 </details>
 
-<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+<p align="right">
+<a href="#top"><sub>↑ RETURN TO SYSTEM CORE</sub></a>
+</p>
 
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
+<img src="div.svg" width="100%" height="6" alt="System Divider">
+
+---
 
 <a id="stack"></a>
 
-## <img src="https://api.iconify.design/fluent-emoji/hammer-and-wrench.svg" width="32" height="32" align="absmiddle" alt=""> Tech Stack
+## `03 // TECHNOLOGY.ARSENAL`
 
 <div align="center">
 
-<table>
-<tr>
-<td valign="middle"><img src="https://api.iconify.design/fluent-emoji/artist-palette.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;<b>Frontend</b></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=5" width="346" alt="Frontend Technologies"><img src="https://api.iconify.design/devicon/react.svg?width=58&height=58" width="58" height="58" hspace="8" alt="React Native" title="React Native"><img src="https://skillicons.dev/icons?i=nextjs,tailwind&perline=2" width="130" alt="Next.js and Tailwind CSS"></td>
-</tr>
-<tr>
-<td valign="middle"><img src="https://api.iconify.design/fluent-emoji/gear.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;<b>Backend&nbsp;&amp;&nbsp;DB</b></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&perline=6" width="418" alt="Backend and Database Technologies"></td>
-</tr>
-<tr>
-<td valign="middle"><img src="https://api.iconify.design/fluent-emoji/toolbox.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;<b>Dev&nbsp;Tools</b></td>
-<td valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=6" width="418" alt="Development Tools"></td>
-</tr>
-</table>
+### `> FRONTEND SYSTEMS`
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend Technologies">
+
+<br><br>
+
+### `> BACKEND & DATABASE`
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,mongodb,mysql&theme=dark" alt="Backend Technologies">
+
+<br><br>
+
+### `> DEVELOPMENT TOOLS`
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&theme=dark" alt="Development Tools">
+
+<br><br>
+
+### `> ENGINEERING WORKFLOW`
+
+```text
+┌─────────────────────────────────────────────┐
+│                                             │
+│   PLAN → DESIGN → DEVELOP → TEST → DEPLOY  │
+│                                             │
+│   DEBUG → REFACTOR → OPTIMIZE → REPEAT     │
+│                                             │
+└─────────────────────────────────────────────┘
+```
+
+<br>
+
+<img src="cat-laptop.svg" width="150" alt="Developer Illustration">
+
+### `BUILD • LEARN • IMPROVE • REPEAT`
 
 </div>
 
-<div align="center">
+<p align="right">
+<a href="#top"><sub>↑ RETURN TO SYSTEM CORE</sub></a>
+</p>
 
-<img src="cat-laptop.svg" width="160" alt="Animated Developer Cat">
+<img src="div.svg" width="100%" height="6" alt="System Divider">
 
-*Build • Learn • Improve • Repeat*
-
-</div>
-
-<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
-
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
+---
 
 <a id="analytics"></a>
 
-## <img src="https://api.iconify.design/fluent-emoji/bar-chart.svg" width="32" height="32" align="absmiddle" alt=""> GitHub Analytics
+## `04 // SYSTEM.ANALYTICS`
 
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="50%" align="center">
+### `> GITHUB CORE METRICS`
 
-<img src="https://github-stats-extended.vercel.app/api?username=Ememman&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&card_width=495" width="100%" alt="All-Time GitHub Statistics">
+<br>
 
-</td>
-<td width="50%" align="center">
+<img src="https://github-stats-extended.vercel.app/api?username=Ememman&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&card_width=495" width="49%" alt="GitHub Statistics">
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ememman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=495" width="100%" alt="GitHub Most Used Languages">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ememman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=495" width="49%" alt="Top Languages">
 
-</td>
-</tr>
-</table>
+<br><br>
 
 <img src="https://streak-stats.demolab.com?user=Ememman&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Contribution Streak">
 
+<br><br>
+
+```text
+┌────────────────────────────────────────────┐
+│              CONTRIBUTION ENGINE           │
+│                                            │
+│       COMMIT → PUSH → REVIEW → MERGE      │
+│                                            │
+│                 [ ACTIVE ]                 │
+└────────────────────────────────────────────┘
+```
+
 <br>
 
-<img src="https://api.iconify.design/fluent-emoji/fire.svg" width="22" height="22" align="absmiddle" alt=""> *Commit • Push • Repeat*
+`COMMIT • PUSH • REPEAT`
 
 </div>
 
-<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+<p align="right">
+<a href="#top"><sub>↑ RETURN TO SYSTEM CORE</sub></a>
+</p>
 
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
+<img src="div.svg" width="100%" height="6" alt="System Divider">
+
+---
 
 <a id="activity"></a>
 
-## <img src="https://api.iconify.design/fluent-emoji/snake.svg" width="32" height="32" align="absmiddle" alt=""> Contribution Activity
+## `05 // CONTRIBUTION.ACTIVITY`
 
 <div align="center">
+
+### `> ACTIVITY STREAM`
 
 <img src="https://raw.githubusercontent.com/Ememman/Ememman/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake">
 
+<br><br>
+
+```text
+SYSTEM LOG
+
+[✓] CODE GENERATED
+[✓] COMMITS REGISTERED
+[✓] CONTRIBUTIONS SYNCHRONIZED
+[✓] DEVELOPMENT ENGINE ACTIVE
+```
+
 </div>
 
-<p align="right"><a href="#top"><sub>↑ Back to top</sub></a></p>
+<p align="right">
+<a href="#top"><sub>↑ RETURN TO SYSTEM CORE</sub></a>
+</p>
 
-<img src="div.svg" width="100%" height="6" alt="Section Divider">
+<img src="div.svg" width="100%" height="6" alt="System Divider">
+
+---
 
 <a id="connect"></a>
 
-## <img src="https://api.iconify.design/fluent-emoji/handshake.svg" width="32" height="32" align="absmiddle" alt=""> Let's Connect
+## `06 // ESTABLISH.CONNECTION`
 
 <div align="center">
 
-**Have an idea or a project in mind? Let's build something great together.**
+### `> CONNECTION REQUEST`
+
+**Have an idea, project, or system that needs to be built?**
+
+Let's create something useful, scalable, and meaningful.
 
 <br>
 
-<a href="https://emman-os-portfolio.com/"><img src="https://img.shields.io/badge/Portfolio-FF7133?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/james-emmanuel-mendoza-46b377373/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/Ememman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://emman-os-portfolio.com/">
+<img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=05070A" alt="Portfolio">
+</a>
+
+<a href="https://www.linkedin.com/in/james-emmanuel-mendoza-46b377373/">
+<img src="https://img.shields.io/badge/LINKEDIN-05070A?style=for-the-badge&logo=linkedin&logoColor=00F5FF" alt="LinkedIn">
+</a>
+
+<a href="https://github.com/Ememman">
+<img src="https://img.shields.io/badge/GITHUB-05070A?style=for-the-badge&logo=github&logoColor=00F5FF" alt="GitHub">
+</a>
 
 <br><br>
 
-<i>"Building meaningful applications, learning continuously, and improving one commit at a time."</i>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=700&height=35&lines=Code+is+like+life%3A+refactor%2C+learn%2C+grow.;Every+bug+is+a+lesson+in+disguise.;Ship+with+purpose.+Live+with+passion.;Keep+building.+Keep+learning.+%F0%9F%9A%80" alt="Footer Animation">
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║       SYSTEM STATUS: READY                   ║
+║       DEVELOPER STATUS: ACTIVE               ║
+║       BUILD STATUS: IN PROGRESS              ║
+║                                              ║
+║       "Build with purpose. Keep learning."   ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=twinkling" width="100%" alt="Footer">
+<i>Building meaningful applications, learning continuously, and improving one commit at a time.</i>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&height=35&lines=SYSTEMS+ARE+BUILT%2C+NOT+DISCOVERED.;EVERY+BUG+IS+DATA.;SHIP+WITH+PURPOSE.;KEEP+BUILDING.+KEEP+LEARNING." alt="Footer Animation">
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070A,50:071A24,100:00F5FF&height=120&section=footer&animation=twinkling" width="100%" alt="Futuristic Footer">
 
 </div>
